@@ -9,6 +9,7 @@ import { initReviews } from './reviews.js';
 import { initContent, reload } from './content.js';
 import { initBlog, loadBlog } from './blog.js';
 import { countVisit } from './storage.js';
+import {sayHello} from './hi_button.js';
 
 async function init() {
     // 1. Обработчики событий подключаются один раз
@@ -21,6 +22,7 @@ async function init() {
     initReviews();
     initContent();
     initBlog();
+    sayHello();
     document.getElementById('visits-count').textContent = `Загрузок в этой вкладке: ${countVisit()}`;
 
     // 2. Локальные данные и Blog грузятся независимо друг от друга
